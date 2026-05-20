@@ -10,6 +10,9 @@ return {
             end
             require("nvim-tree").setup({
                 on_attach = default_mappings,
+                filters = {
+                    custom = { "^\\.bare$" },
+                },
                 renderer = {
                     icons = {
                         web_devicons = {

@@ -1,8 +1,7 @@
 return {
     {
         "nvim-telescope/telescope.nvim",
-        event = "VimEnter",
-        branch = "0.1.x",
+        branch = "master",
         dependencies = {
             "nvim-lua/plenary.nvim",
             {
@@ -17,6 +16,12 @@ return {
         },
         config = function()
             require("telescope").setup({
+                defaults = {
+                    file_ignore_patterns = {
+                        "%.bare/",
+                        "%.bare$",
+                    },
+                },
                 extensions = {
                     ["ui-select"] = {
                         require("telescope.themes").get_dropdown(),

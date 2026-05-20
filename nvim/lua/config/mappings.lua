@@ -18,3 +18,4 @@ vim.keymap.set("n", "<C-h>", "<C-w><C-h>", { desc = "Move to window to the left 
 vim.keymap.set("n", "<C-j>", "<C-w><C-j>", { desc = "Move to window below the current one" })
 vim.keymap.set("n", "<C-k>", "<C-w><C-k>", { desc = "Move to window above the current one" })
 vim.keymap.set("n", "<C-l>", "<C-w><C-l>", { desc = "Move to window to the right of the current one" })
+

@@ -7,11 +7,6 @@ return {
             "williamboman/mason-lspconfig.nvim",
             "WhoIsSethDaniel/mason-tool-installer.nvim",
 
-            -- Status updates for LSP.
-            { "j-hui/fidget.nvim", opts = {} },
-
-            -- Lua LSP configuration for Neovim configuration, runtime, plugins, and APIs.
-            { "folke/neodev.nvim", opts = {} },
         },
         config = function()
             vim.api.nvim_create_autocmd("LspAttach", {
@@ -95,7 +90,6 @@ return {
             -- A table of LSP servers to their configuration options.
             -- Adding an LSP server here configures it automatically.
             local lsp_servers = {
-                gopls = {},
                 lua_ls = {
                     settings = {
                         Lua = {
@@ -105,13 +99,7 @@ return {
                         },
                     },
                 },
-                basedpyright = {},
-                ruby_lsp = {
-                    init_options = {
-                      formatter = 'standard',
-                      linters = { 'standard' },
-                    },
-                },
+                ruff = {},
             }
 
             -- Mason is used to install LSP tooling.

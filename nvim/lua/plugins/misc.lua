@@ -1,5 +1,12 @@
 return {
     {
+        "savq/melange-nvim",
+        priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("melange")
+        end,
+    },
+    {
         "numToStr/Comment.nvim",
         opts = {},
     },
@@ -14,12 +21,6 @@ return {
                 changedelete = { text = "~" },
             },
         },
-    },
-    {
-        "folke/todo-comments.nvim",
-        event = "VimEnter",
-        dependencies = { "nvim-lua/plenary.nvim" },
-        opts = { signs = false },
     },
     {
         "echasnovski/mini.nvim",
